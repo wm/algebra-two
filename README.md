@@ -28,7 +28,7 @@ The page has four topics, switched at the top:
   *30 Problem Factoring 02*, *30 Problem Factoring 03*,
   *Factoring Techniques: The Real Deal 01*, *02* and *04*, and problems 5–10
   of *Factoring Techniques 05*.
-- **Parabolas** — solving quadratics by factoring, completing the square and
+- **Quadratics & parabolas** — solving quadratics by factoring, completing the square and
   the quadratic formula; converting standard form to vertex form; reading the
   vertex, roots and y-intercept; focal length, focus, directrix and latus
   rectum; building a parabola from its vertex and a point; and where a parabola
