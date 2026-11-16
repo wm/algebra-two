@@ -8,7 +8,7 @@ method applies — alongside every problem solved step by step.
 
 ## Contents
 
-The page has three topics, switched at the top:
+The page has four topics, switched at the top:
 
 - **Equations** — clearing denominators, distributing awkward coefficients,
   rational equations, substitution, infinite continued fractions, quadratics.
@@ -28,6 +28,15 @@ The page has three topics, switched at the top:
   *30 Problem Factoring 02*, *30 Problem Factoring 03*,
   *Factoring Techniques: The Real Deal 01*, *02* and *04*, and problems 5–10
   of *Factoring Techniques 05*.
+- **Parabolas** — solving quadratics by factoring, completing the square and
+  the quadratic formula; converting standard form to vertex form; reading the
+  vertex, roots and y-intercept; focal length, focus, directrix and latus
+  rectum; building a parabola from its vertex and a point; and where a parabola
+  meets a line. Built from *Graphing Parabolas Using Vertex Form* and *02*,
+  *Full Parabola 01* and *02*, and *Quadratics Quiz Review 01*. Each graphing
+  problem has its own sketch, and a **Practice test** tab has eleven new
+  problems matched one for one to the Quiz Review (written for the guide, not
+  from the teacher).
 
 Each topic has three tabs: a decision **Checklist**, the **Patterns** with their
 cues, and the **Solved problems** with collapsible solutions.
@@ -52,7 +61,7 @@ type.
 ## Notes on the answers
 
 Every solution was worked by hand and then verified symbolically with SymPy.
-Six answers disagree with the teacher's keys, and each is flagged inline on the
+Seven answers disagree with the teacher's keys, and each is flagged inline on the
 problem itself:
 
 - **0A 05 #2** — the key combines `4x + 4x − 10x` into `−10x`; that sum is `−2x`,
@@ -69,6 +78,8 @@ problem itself:
 - **Factoring Techniques 05 #8** — the key's working line is right,
   `(x⁸+9)(x⁴+3)(x⁴−3)`, but the boxed answer `(x⁸+9)(x⁴+9)(x²+3)(x²−3)`
   multiplies out to `x¹⁶ − 72x⁸ − 729`.
+- **Full Parabola 01 #5** — the key gives the y-intercept as `(0, 85/3)`; the
+  equation's constant, and the key's own working, use `86/3`.
 
 The Lines solutions follow the teacher's own steps from the keys: a right
 triangle and a proportion for segment ratios, one slope set equal to the
@@ -80,8 +91,8 @@ labels are by sheet: `F02`, `F03`, `RD01`, `RD02`, `RD04`, `FT05`. Part I of
 *Factoring 02* asks for the factored form, but its key only fills in the missing
 term, so those factored forms were added here.
 
-No key was supplied for *The Basics of Unit 0B*, so those six answers are
-verified but not compared. In **#1** both `k = 4` and `k = 2` work; `k = 2`
+No key was supplied for *The Basics of Unit 0B* or *Graphing Parabolas Using
+Vertex Form 02*, so those answers are verified but not compared. In **#1** both `k = 4` and `k = 2` work; `k = 2`
 makes one line vertical and the other horizontal, so it has to be checked in
 the original equations rather than with slopes.
 
