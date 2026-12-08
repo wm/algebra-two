@@ -8,7 +8,7 @@ method applies — alongside every problem solved step by step.
 
 ## Contents
 
-The page has four topics, switched at the top:
+The page has five topics, switched at the top:
 
 - **Equations** — clearing denominators, distributing awkward coefficients,
   rational equations, substitution, infinite continued fractions, quadratics.
@@ -37,6 +37,13 @@ The page has four topics, switched at the top:
   problem has its own sketch, and a **Practice test** tab has eleven new
   problems matched one for one to the Quiz Review (written for the guide, not
   from the teacher).
+- **Circles** — completing the square to find a circle's center and radius;
+  circles tangent to an axis or a vertical line, or tangent to a line at a
+  given point; a center from two lines; a circle through two points with its
+  center on a line; a circle from its diameter's endpoints; the closest points
+  of two circles (similar triangles); and the chord an axis cuts off. Built
+  from *Six Satisfying Sircles* and *5 Grand Circle Problems*. Every problem has
+  its own sketch.
 
 Each topic has three tabs: a decision **Checklist**, the **Patterns** with their
 cues, and the **Solved problems** with collapsible solutions.
@@ -61,7 +68,7 @@ type.
 ## Notes on the answers
 
 Every solution was worked by hand and then verified symbolically with SymPy.
-Seven answers disagree with the teacher's keys, and each is flagged inline on the
+Eight answers disagree with the teacher's keys, and each is flagged inline on the
 problem itself:
 
 - **0A 05 #2** — the key combines `4x + 4x − 10x` into `−10x`; that sum is `−2x`,
@@ -80,6 +87,8 @@ problem itself:
   multiplies out to `x¹⁶ − 72x⁸ − 729`.
 - **Full Parabola 01 #5** — the key gives the y-intercept as `(0, 85/3)`; the
   equation's constant, and the key's own working, use `86/3`.
+- **Six Satisfying Sircles #2** — the key writes `y = −5 + 4` and then `y = 1`;
+  the second center is `(5, −1)`, not `(5, 1)`.
 
 The Lines solutions follow the teacher's own steps from the keys: a right
 triangle and a proportion for segment ratios, one slope set equal to the
