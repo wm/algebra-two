@@ -41,9 +41,11 @@ The page has five topics, switched at the top:
   circles tangent to an axis or a vertical line, or tangent to a line at a
   given point; a center from two lines; a circle through two points with its
   center on a line; a circle from its diameter's endpoints; the closest points
-  of two circles (similar triangles); and the chord an axis cuts off. Built
-  from *Six Satisfying Sircles* and *5 Grand Circle Problems*. Every problem has
-  its own sketch.
+  of two circles (similar triangles); circles tangent to both axes; a circle
+  tangent to another circle; and the chord an axis cuts off. Built from
+  *Six Satisfying Sircles*, *5 Grand Circle Problems*, *3 Circle Problems*,
+  *¡Quatro Círculos Magníficos!* and *Conic Sections: Circles 02*. Every problem
+  has its own sketch.
 
 Each topic has three tabs: a decision **Checklist**, the **Patterns** with their
 cues, and the **Solved problems** with collapsible solutions.
@@ -89,6 +91,19 @@ problem itself:
   equation's constant, and the key's own working, use `86/3`.
 - **Six Satisfying Sircles #2** — the key writes `y = −5 + 4` and then `y = 1`;
   the second center is `(5, −1)`, not `(5, 1)`.
+
+Two more are worth knowing, though the keys aren't wrong as such:
+
+- **3 Circle Problems #2** — the key rounds the endpoints and then rounds again,
+  giving center `(1.34, 4.89)` and `r² = 23.45`. Unrounded, it is
+  `(4/3, 44/9) ≈ (1.33, 4.89)` and `r² = 1900/81 ≈ 23.46`.
+- **3 Circle Problems #3** — the key gives only the circle touching from
+  outside, `r = 4`. A circle centered at `(3, 8)` that wraps around the given
+  one, `r = 48`, is also tangent.
+
+*Circles 02 #3* doesn't say how big the circle is; like the key, the guide takes
+the intersection points as the ends of a diameter. *Circles 02 #2* repeats
+*Grand #1*.
 
 The Lines solutions follow the teacher's own steps from the keys: a right
 triangle and a proportion for segment ratios, one slope set equal to the
